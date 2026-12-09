@@ -1,4 +1,4 @@
-# Mincofski-
+# Mincofski−hash
 ミンコフスキー空間を微小量暗号として使う
 
 
